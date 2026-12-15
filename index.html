@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carol of Five Lessons</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* one column, sticky tabs, large text for reading in a dim hall */
+:root{--bg:#101a33;--panel:#19264a;--ink:#f7f3ea;--soft:#b9c2da;--gold:#f0c56a;--berry:#e8667a;--line:#31406a;--size:19px;
+--head:"Cormorant Garamond",Georgia,serif;--body:"Source Sans 3",system-ui,sans-serif;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:var(--size)/1.5 var(--body)}
+.wrap{max-width:36rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{text-align:center;padding-block:28px 18px}
+header svg{width:34px;height:34px;fill:var(--gold)}
+h1{font:700 2.5rem/1.05 var(--head);margin:8px 0 6px;text-wrap:balance}
+header p{margin:0;color:var(--soft)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.bar .wrap{display:flex;gap:8px;padding-block:8px}
+.bar a,.bar button{font:600 1rem var(--body);min-height:44px;border-radius:8px;border:1px solid var(--line);color:var(--ink);background:transparent;text-decoration:none;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.bar a{flex:1}.bar button{width:52px}
+.bar a[aria-current="page"]{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+a{color:var(--gold)}a:focus-visible,button:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+main{padding-block:12px 40px}
+ol,ul{list-style:none;margin:0;padding:0}
+.prog li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:12px;padding-block:12px;border-bottom:1px solid var(--line)}
+.time{color:var(--soft);font-variant-numeric:tabular-nums}
+.prog li>a,.prog li>div{display:flex;flex-direction:column;min-width:0;color:var(--ink);text-decoration:none}
+.what{font-weight:600}.detail{color:var(--soft)}
+.read .what::before{content:"";display:inline-block;width:.5em;height:.5em;background:var(--berry);border-radius:50%;margin-right:.45em;vertical-align:.1em}
+.prog li.sing>a{background:var(--panel);border:1px solid var(--gold);border-radius:10px;padding:10px 12px}
+.go{color:var(--gold);font-weight:600;margin-top:4px}
+.index a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
+article{padding-top:36px;scroll-margin-top:70px}
+h2{font:700 1.9rem/1.15 var(--head);color:var(--gold);margin:0;text-wrap:balance}
+.when{margin:2px 0 18px;color:var(--soft)}
+.verse{display:grid;grid-template-columns:1.4rem minmax(0,1fr);gap:8px}
+.n{color:var(--berry);font-weight:600}
+.verse p{margin:0 0 18px}
+.refrain{margin:0 0 22px calc(1.4rem + 8px);padding:2px 0 2px 14px;border-left:2px solid var(--gold);font-style:italic}
+.after{display:flex;justify-content:space-between;gap:12px}
+.after a{padding:10px 0}
+footer{text-align:center;font:600 1.6rem/1.3 var(--head);color:var(--gold);padding-block:10px 40px}
+</style>
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<header class="wrap">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.2 9.8L24 12l-9.8 2.2L12 24l-2.2-9.8L0 12l9.8-2.2z"/></svg>
+<h1>Carol of Five Lessons</h1>
+<p>Programme and carols, 5:30 to 8:50 pm</p>
+</header>
+<div class="bar"><nav class="wrap" aria-label="Sections">
+<a href="#programme" id="t-programme">Programme</a><a href="#carols" id="t-carols">Carols</a>
+<button id="bigger" type="button" aria-label="Change text size">A+</button></nav></div>
+<main class="wrap">
+<section id="v-programme"><ol class="prog"><li class=""><span class="time">5:30</span><div><span class="what">Opening prayers</span></div></li><li class=""><span class="time">5:35</span><div><span class="what">Worship</span></div></li><li class=""><span class="time">5:55</span><div><span class="what">Chairman&#x27;s address</span></div></li><li class="sing"><span class="time">6:00</span><a href="#faithful"><span class="what">Opening carol</span><span class="detail">O Come All Ye Faithful</span><span class="go">Sing along →</span></a></li><li class="read"><span class="time"></span><div><span class="what">Lesson 1: The Fall of Man</span><span class="detail">Genesis 3:1–19, read by a young person</span></div></li><li class="sing"><span class="time">6:05</span><a href="#angels"><span class="what">Congregational carol</span><span class="detail">Angels from the Realms of Glory</span><span class="go">Sing along →</span></a></li><li class="read"><span class="time"></span><div><span class="what">Lesson 2</span><span class="detail">Isaiah 9:1–7</span></div></li><li class=""><span class="time">6:10</span><div><span class="what">Children&#x27;s presentation 1</span></div></li><li class="sing"><span class="time">6:30</span><a href="#christians"><span class="what">Congregational carol</span><span class="detail">Christians Awake</span><span class="go">Sing along →</span></a></li><li class=""><span class="time">6:35</span><div><span class="what">Guest appearance 1</span><span class="detail">Minister Moyinoluwa Nwevo</span></div></li><li class="read"><span class="time"></span><div><span class="what">Lesson 3</span><span class="detail">Isaiah 7:10–15</span></div></li><li class=""><span class="time">6:45</span><div><span class="what">Children&#x27;s presentation 2</span></div></li><li class=""><span class="time">7:05</span><div><span class="what">Guest appearance 2</span><span class="detail">Minister Emmanuel Ogbu</span></div></li><li class="read"><span class="time"></span><div><span class="what">Lesson 4: The Birth of Christ</span><span class="detail">Matthew 1:18–25</span></div></li><li class="sing"><span class="time">7:15</span><a href="#shepherds"><span class="what">Congregational carol</span><span class="detail">While Shepherds Watched Their Flocks</span><span class="go">Sing along →</span></a></li><li class="read"><span class="time"></span><div><span class="what">Lesson 5</span><span class="detail">John 1:1–14, read by Rev. Anthony Akinmoyo</span></div></li><li class=""><span class="time">7:20</span><div><span class="what">Adult choir special 1</span><span class="detail">How Excellent Is Thy Loving Kindness</span></div></li><li class=""><span class="time">7:30</span><div><span class="what">Message and prayers</span></div></li><li class=""><span class="time">7:50</span><div><span class="what">Adult choir special 2</span><span class="detail">Glory to the King Medley</span></div></li><li class=""><span class="time">8:15</span><div><span class="what">Refreshments and varieties</span><span class="detail">Cutting of the cake and fun activities</span></div></li><li class="sing"><span class="time">8:35</span><a href="#joy"><span class="what">Congregational carol</span><span class="detail">Joy to the World</span><span class="go">Sing along →</span></a></li><li class=""><span class="time">8:40</span><div><span class="what">Doxology</span><span class="detail">A special rendition by all</span></div></li><li class=""><span class="time">8:45</span><div><span class="what">Closing prayer</span><span class="detail">Ends 8:50 pm</span></div></li></ol></section>
+<section id="v-carols"><ul class="index"><li><a href="#faithful"><span>O Come All Ye Faithful</span><span class="time">6:00</span></a></li><li><a href="#angels"><span>Angels from the Realms of Glory</span><span class="time">6:05</span></a></li><li><a href="#christians"><span>Christians Awake</span><span class="time">6:30</span></a></li><li><a href="#shepherds"><span>While Shepherds Watched Their Flocks</span><span class="time">7:15</span></a></li><li><a href="#joy"><span>Joy to the World</span><span class="time">8:35</span></a></li></ul><article id="faithful"><h2>O Come All Ye Faithful</h2><p class="when">6:00 pm</p><div class="verse"><span class="n">1</span><p>O come, all ye faithful, joyful and triumphant,<br>O come ye, O come ye to Bethlehem!<br>Come, and behold Him, born the King of angels!</p></div><p class="refrain">O come, let us adore Him;<br>O come, let us adore Him;<br>O come, let us adore Him, Christ, the Lord!</p><div class="verse"><span class="n">2</span><p>God of God, Light of Light,<br>lo, He abhors not the virgin&#x27;s womb;<br>very God, begotten not created;</p></div><p class="refrain">O come, let us adore Him;<br>O come, let us adore Him;<br>O come, let us adore Him, Christ, the Lord!</p><div class="verse"><span class="n">3</span><p>Sing, choirs of angels; sing in exultation;<br>sing, all ye citizens of heav&#x27;n above!<br>Glory to God, all glory in the highest!</p></div><p class="refrain">O come, let us adore Him;<br>O come, let us adore Him;<br>O come, let us adore Him, Christ, the Lord!</p><div class="verse"><span class="n">4</span><p>Yea, Lord, we greet Thee, born this happy morning;<br>Jesus, to Thee be all glory giv&#x27;n!<br>Word of the Father, now in flesh appearing!</p></div><p class="refrain">O come, let us adore Him;<br>O come, let us adore Him;<br>O come, let us adore Him, Christ, the Lord!</p><nav class="after"><a href="#programme">← Programme</a><a href="#angels">Next carol →</a></nav></article><article id="angels"><h2>Angels from the Realms of Glory</h2><p class="when">6:05 pm</p><div class="verse"><span class="n">1</span><p>Angels from the realms of glory,<br>wing your flight o&#x27;er all the earth;<br>ye who sang creation&#x27;s story,<br>now proclaim Messiah&#x27;s birth.</p></div><p class="refrain">Come and worship<br>Christ the new born King<br>Come and worship<br>Worship Christ the new born King</p><div class="verse"><span class="n">2</span><p>Shepherds in the field abiding,<br>watching o&#x27;er your flocks by night,<br>God with man is now residing,<br>yonder shines the infant light;</p></div><p class="refrain">Come and worship<br>Christ the new born King<br>Come and worship<br>Worship Christ the new born King</p><div class="verse"><span class="n">3</span><p>Sages, leave your contemplations,<br>Brighter visions beam afar;<br>Seek the great desire of nations,<br>Ye have seen His natal star;</p></div><p class="refrain">Come and worship<br>Christ the new born King<br>Come and worship<br>Worship Christ the new born King</p><div class="verse"><span class="n">4</span><p>Saints, before the altar bending,<br>Watching long in hope and fear;<br>Suddenly the Lord, descending,<br>In His temple shall appear.</p></div><p class="refrain">Come and worship<br>Christ the new born King<br>Come and worship<br>Worship Christ the new born King</p><nav class="after"><a href="#programme">← Programme</a><a href="#christians">Next carol →</a></nav></article><article id="christians"><h2>Christians Awake</h2><p class="when">6:30 pm</p><div class="verse"><span class="n">1</span><p>Christians, awake, salute the happy morn,<br>whereon the Savior of the world was born;<br>rise to adore the mystery of love,<br>which hosts of angels chanted from above;<br>with them the joyful tidings were begun<br>of God incarnate and the virgin&#x27;s Son.</p></div><div class="verse"><span class="n">2</span><p>Then to the watchful shepherds it was told,<br>who heard th&#x27;angelic herald&#x27;s voice: &quot;Behold,<br>I bring good tidings of a Savior&#x27;s birth<br>to you and all the nations of the earth;<br>this day hath God fulfilled His promised word;<br>this day is born a Savior, Christ the Lord.&quot;</p></div><div class="verse"><span class="n">3</span><p>He spake, and straightway the celestial choir<br>in hymns of joy, unknown before, conspire;<br>the praises of redeeming love they sang,<br>and heav&#x27;n&#x27;s whole orb with alleluias rang;<br>God&#x27;s highest glory was their anthem still,<br>peace on the earth, and unto men good will.</p></div><div class="verse"><span class="n">4</span><p>To Bethl&#x27;hem straight the happy shepherds ran,<br>to see the wonder God had wrought for man;<br>and found, with Joseph and the blessed maid,<br>her Son, the Savior, in a manger laid;<br>amazed, the wondrous story they proclaim,<br>the earliest heralds of the Savior&#x27;s name.</p></div><div class="verse"><span class="n">5</span><p>Oh, may we keep and ponder in our mind<br>God&#x27;s wondrous love in saving lost mankind!<br>Trace we the Babe, who hath retrieved our loss,<br>from His poor manger to His bitter cross.<br>Tread in His steps, assisted by His grace,<br>till our imperfect state God doth replace.</p></div><div class="verse"><span class="n">6</span><p>Then may we hope, th&#x27;angelic hosts among,<br>to sing, redeemed, a glad triumphal song;<br>He that was born upon this joyful day<br>around us all His glory shall display;<br>saved by His love, incessant we shall sing<br>eternal praise to heav&#x27;n&#x27;s almighty King.</p></div><nav class="after"><a href="#programme">← Programme</a><a href="#shepherds">Next carol →</a></nav></article><article id="shepherds"><h2>While Shepherds Watched Their Flocks</h2><p class="when">7:15 pm</p><div class="verse"><span class="n">1</span><p>While shepherds watched their flocks by night,<br>all seated on the ground,<br>an angel of the Lord came down,<br>and glory shone around.</p></div><div class="verse"><span class="n">2</span><p>&quot;Fear not,&quot; said he, for mighty dread<br>had seized their troubled mind;<br>&quot;glad tidings of great joy I bring<br>to you and all mankind.</p></div><div class="verse"><span class="n">3</span><p>&quot;To you, in David&#x27;s town, this day<br>is born of David&#x27;s line<br>a Savior, who is Christ the Lord;<br>and this shall be the sign:</p></div><div class="verse"><span class="n">4</span><p>&quot;The heavenly babe you there shall find<br>to human view displayed,<br>all simply wrapped in swaddling clothes<br>and in a manger laid.&quot;</p></div><div class="verse"><span class="n">5</span><p>Thus spoke the angel. Suddenly<br>appeared a shining throng<br>of angels praising God, who thus<br>addressed their joyful song:</p></div><div class="verse"><span class="n">6</span><p>&quot;All glory be to God on high,<br>and to the earth be peace;<br>to those on whom his favor rests<br>goodwill shall never cease.&quot;</p></div><nav class="after"><a href="#programme">← Programme</a><a href="#joy">Next carol →</a></nav></article><article id="joy"><h2>Joy to the World</h2><p class="when">8:35 pm</p><div class="verse"><span class="n">1</span><p>Joy to the world; the Lord is come;<br>Let Earth receive her King;<br>Let ev&#x27;ry heart prepare him room,<br>And heav&#x27;n and nature sing.</p></div><div class="verse"><span class="n">2</span><p>Joy to the Earth, the Savior reigns;<br>Our mortal songs employ,<br>While fields and floods, rocks, hills and plains,<br>Repeat the sounding joy.</p></div><div class="verse"><span class="n">3</span><p>No more let sins and sorrows grow,<br>Nor thorns infest the ground;<br>He comes to make his blessings flow<br>Far as the curse is found.</p></div><div class="verse"><span class="n">4</span><p>He rules the world with truth and grace,<br>And makes the nations prove<br>The glories of his righteousness,<br>And wonders of his love.</p></div><nav class="after"><a href="#programme">← Programme</a><span></span></nav></article></section>
+</main>
+<footer class="wrap">Feliz Navidad!<br>We wish you a Merry Christmas</footer>
+<script>
+(function(){
+var ids=['faithful', 'angels', 'christians', 'shepherds', 'joy'],$=function(i){return document.getElementById(i)};
+function show(){
+  var h=location.hash.slice(1),song=ids.indexOf(h)>-1,c=song||h==="carols";
+  $("v-programme").hidden=c;$("v-carols").hidden=!c;
+  $("t-programme").toggleAttribute("aria-current",false);$("t-carols").toggleAttribute("aria-current",false);
+  $(c?"t-carols":"t-programme").setAttribute("aria-current","page");
+  if(song)$(h).scrollIntoView();else if(h)window.scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+var sizes=[19,22,26],s=0;
+try{s=+localStorage.getItem("size")||0}catch(x){}
+function size(){document.documentElement.style.setProperty("--size",sizes[s%3]+"px")}
+size();
+$("bigger").onclick=function(){s=(s+1)%3;size();try{localStorage.setItem("size",s)}catch(x){}};
+function wake(){if(navigator.wakeLock&&!document.hidden)navigator.wakeLock.request("screen").catch(function(){})}
+addEventListener("click",wake,{once:true});
+})();
+</script>
+</body>
+</html>
